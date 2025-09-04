@@ -36,7 +36,7 @@ def main():
     sorted_lines, header_indices = sort_lists_alphabetically(lines)
 
     with open('README.md', 'w') as file:
-        file.writelines(sorted_lines)
+        file.writelines(sorted_line)
 
 if __name__ == "__main__":
     main()
